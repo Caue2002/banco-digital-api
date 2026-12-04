@@ -7,6 +7,9 @@ além de integrações externas (ViaCEP) e boas práticas de API.
 
 ![CI](https://github.com/Caue2002/banco-digital-api/actions/workflows/ci.yml/badge.svg)
 
+**Demo ao vivo:** https://banco-digital-api-u919.onrender.com/swagger-ui/index.html
+*(Render free tier — a primeira requisição após inatividade pode demorar ~30s)*
+
 ## Padrões de projeto aplicados
 
 | Padrão | Implementação |
